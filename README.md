@@ -23,5 +23,6 @@ Todos os projetos foram desenvolvidos em **C** e possuem um `Makefile` próprio.
 ```bash
 cd trabalho-01-polinomios
 make
+```
 
 O comando make compila os arquivos-fonte e gera os executáveis correspondentes na pasta (por exemplo, ./polinomios e ./gerador no Trabalho 1). Para consultar os nomes exatos dos binários, parâmetros ou formato de entrada e saída, acesse o README.md e o relatorio.pdf dentro de cada subpasta.
