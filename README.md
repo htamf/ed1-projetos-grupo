@@ -4,7 +4,7 @@ Repositório com os trabalhos práticos desenvolvidos em grupo para a disciplina
 
 ## Autoras
 
-* **Ágata Mandaji** — [@htamf](https://github.com/htamf)
+* **Ágata Mandaji de Freitas** — [@htamf](https://github.com/htamf)
 * **Laura Honorato de Araújo** 
 * **Laura Rodrigues Ramos de Moura** 
 
