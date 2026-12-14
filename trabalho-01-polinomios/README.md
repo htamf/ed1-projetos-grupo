@@ -1,5 +1,3 @@
-Markdown
-
 # Trabalho 01 — Polinômios Esparsos
 
 Implementação de Tipo Abstrato de Dados (TAD) em **C** para representação e manipulação de polinômios esparsos na disciplina **SCC0223 — Estruturas de Dados I (ICMC/USP)**.
@@ -20,16 +18,16 @@ Na pasta do trabalho, compile com:
 
 ```bash
 make
+```
 
 O Makefile gera os executáveis ./polinomios e ./gerador. Para executar o programa principal:
-Bash
-
+```bash
 ./polinomios
+```
 
 Para gerar uma entrada de teste com o gerador e executar:
-Bash
-
+```bash
 ./gerador > entrada.txt
 ./polinomios < entrada.txt
-
+```
 Consulte o relatorio.pdf para detalhes sobre os comandos, limites e análises.
