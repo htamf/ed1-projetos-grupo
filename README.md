@@ -5,8 +5,8 @@ Repositório com os trabalhos práticos desenvolvidos em grupo para a disciplina
 ## Autoras
 
 * **Ágata Mandaji** — [@htamf](https://github.com/htamf)
-* **[Laura Honorato de Araújo]** — [@usuario1](https://github.com/usuario1)
-* **[Laura Rodrigues Ramos de Moura]** — [@usuario2](https://github.com/usuario2)
+* **Laura Honorato de Araújo** 
+* **Laura Rodrigues Ramos de Moura** 
 
 ## Estrutura do Repositório
 
@@ -22,6 +22,6 @@ Todos os projetos foram desenvolvidos em **C** e possuem um `Makefile` próprio.
 
 ```bash
 cd trabalho-01-polinomios
-make ```
+make
 
 O comando make compila os arquivos-fonte e gera os executáveis correspondentes na pasta (por exemplo, ./polinomios e ./gerador no Trabalho 1). Para consultar os nomes exatos dos binários, parâmetros ou formato de entrada e saída, acesse o README.md e o relatorio.pdf dentro de cada subpasta.
