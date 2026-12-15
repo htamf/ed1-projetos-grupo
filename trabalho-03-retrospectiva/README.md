@@ -1,6 +1,3 @@
-### `trabalho-03-retrospectiva/README.md`
-
-```markdown
 # Trabalho 03 — Retrospectiva Musical
 
 Implementação em **C** de um sistema de retrospectiva musical com consultas de ranking e histórico de audições na disciplina **SCC0223 — Estruturas de Dados I (ICMC/USP)**.
