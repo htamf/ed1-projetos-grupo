@@ -30,8 +30,6 @@ Isso gera os executáveis ./main e ./gerador. Para executar o programa principal
 O gerador lê o nome da rajada e o valor de n pela entrada padrão:
 ```bash
 echo "POSICAO 50000" | ./gerador > entrada.txt
-```
-Consulte o relatorio.pdf para detalhes sobre os comandos, medições e casos de teste.
 ./main < entrada.txt
-
+```
 Consulte o relatorio.pdf para detalhes sobre os comandos, medições e casos de teste.
